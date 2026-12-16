@@ -2,7 +2,7 @@
 
 Official implementation of paper: Conditional Motion In-betweeening.
 
-[Paper](https://www.sciencedirect.com/science/article/pii/S0031320322003752) | [Project Page](https://k-jihoon.github.io/Conditional-Motion-In-Betweening/) | [YouTube](https://youtu.be/XAELcHOREJ8)
+[Paper](https://www.sciencedirect.com/science/article/pii/S0031320322003752) | [Project Page](https://jihoonkr.github.io/Conditional-Motion-In-Betweening/) | [YouTube](https://youtu.be/XAELcHOREJ8)
 
 <p align="center">
   <img src="assets/graphical_abstract.jpg" alt="Graphical Abstract"/>
@@ -124,5 +124,5 @@ abstract = {Motion in-betweening (MIB) is a process of generating intermediate s
 
 ## Author
 
-* [Jihoon Kim](https://github.com/k-jihoon)
+* [Jihoon Kim](https://github.com/jihoonkr)
 * [Taehyun Byun](https://github.com/childtoy)
